@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 4 - Warm & Cozy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f5ede0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      background: #8B5E3C;
+      color: #f5ede0;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+    .card {
+      background: #fffaf4;
+      border-radius: 24px;
+      padding: 48px;
+      max-width: 540px;
+      width: 100%;
+      box-shadow: 0 8px 40px rgba(139, 94, 60, 0.12);
+      border: 1px solid #ead9c4;
+    }
+    .brand {
+      font-family: 'Lora', serif;
+      font-size: 14px;
+      color: #8B5E3C;
+      margin-bottom: 36px;
+      letter-spacing: 0.5px;
+    }
+    .progress {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 36px;
+      align-items: center;
+    }
+    .progress-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #e8d5c0;
+    }
+    .progress-dot.done { background: #8B5E3C; }
+    .progress-dot.active { background: #c49a6c; width: 24px; border-radius: 4px; }
+    .step-label {
+      font-size: 12px;
+      color: #c49a6c;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: #3d2b1f;
+      margin-bottom: 32px;
+      line-height: 1.4;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .option {
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: 1.5px solid #e8d5c0;
+      cursor: pointer;
+      font-size: 15px;
+      color: #5a3e2b;
+      transition: all 0.2s;
+      background: white;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .option:hover { border-color: #8B5E3C; background: #fdf5ec; }
+    .option.selected { border-color: #8B5E3C; background: #8B5E3C; color: white; }
+    .option-icon { font-size: 20px; }
+    .footer {
+      margin-top: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .back { color: #c49a6c; font-size: 14px; cursor: pointer; }
+    .next-btn {
+      background: #8B5E3C;
+      color: #fffaf4;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      letter-spacing: 0.3px;
+    }
+    .cup-decoration {
+      text-align: right;
+      font-size: 32px;
+      margin-bottom: 8px;
+      opacity: 0.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 4 — Warm & Cozy</div>
+  <div class="card">
+    <div class="cup-decoration">☕</div>
+    <div class="brand">Basecamp Coffee — Find Your Cup</div>
+    <div class="progress">
+      <div class="progress-dot done"></div>
+      <div class="progress-dot done"></div>
+      <div class="progress-dot active"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+      <div class="progress-dot"></div>
+    </div>
+    <div class="step-label">Question 3 of 6</div>
+    <h1>It's Friday night. Where are you?</h1>
+    <div class="options">
+      <div class="option">
+        <span class="option-icon">🎸</span>
+        At a concert I found out about this morning
+      </div>
+      <div class="option selected">
+        <span class="option-icon">🛋️</span>
+        On my couch with snacks and a good show
+      </div>
+      <div class="option">
+        <span class="option-icon">🍰</span>
+        At a dessert spot with my best friends
+      </div>
+      <div class="option">
+        <span class="option-icon">📚</span>
+        At home with a book and zero regrets
+      </div>
+      <div class="option">
+        <span class="option-icon">🔧</span>
+        Getting things done. Friday's just another day.
+      </div>
+    </div>
+    <div class="footer">
+      <span class="back">← Back</span>
+      <button class="next-btn">Next question →</button>
+    </div>
+  </div>
+</body>
+</html>

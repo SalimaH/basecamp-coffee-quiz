@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 2 - Minimal & Clean</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      background: #111;
+      color: white;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+    .card {
+      background: white;
+      border-radius: 4px;
+      padding: 56px;
+      max-width: 560px;
+      width: 100%;
+      border: 1px solid #e8e8e8;
+    }
+    .brand {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #999;
+      margin-bottom: 48px;
+      font-weight: 500;
+    }
+    .progress-bar {
+      height: 1px;
+      background: #eee;
+      margin-bottom: 48px;
+      position: relative;
+    }
+    .progress-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 40%;
+      background: #111;
+    }
+    .step-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #bbb;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 300;
+      color: #111;
+      margin-bottom: 40px;
+      line-height: 1.4;
+      letter-spacing: -0.5px;
+    }
+    .options { display: flex; flex-direction: column; gap: 0; }
+    .option {
+      padding: 18px 0;
+      border-bottom: 1px solid #f0f0f0;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 400;
+      color: #444;
+      transition: all 0.15s;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .option:first-child { border-top: 1px solid #f0f0f0; }
+    .option:hover { color: #111; }
+    .option.selected { color: #111; font-weight: 500; }
+    .option.selected::after { content: '✓'; color: #111; }
+    .footer {
+      margin-top: 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .back { color: #bbb; font-size: 14px; cursor: pointer; }
+    .next-btn {
+      background: #111;
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 2px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 2 — Minimal & Clean</div>
+  <div class="card">
+    <div class="brand">Basecamp Coffee</div>
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="step-label">Question 3 of 6</div>
+    <h1>It's Friday night. Where are you?</h1>
+    <div class="options">
+      <div class="option">At a concert I found out about this morning</div>
+      <div class="option selected">On my couch with snacks and a good show</div>
+      <div class="option">At a dessert spot with my best friends</div>
+      <div class="option">At home with a book and zero regrets</div>
+      <div class="option">Getting things done. Friday's just another day.</div>
+    </div>
+    <div class="footer">
+      <span class="back">← Back</span>
+      <button class="next-btn">Continue</button>
+    </div>
+  </div>
+</body>
+</html>
